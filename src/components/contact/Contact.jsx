@@ -15,17 +15,17 @@ const Contact = () => {
             <MdOutlineEmail className='contact__option-icon'/>
             <h4>Email</h4>
             <h5>exsample@gmail.com</h5>
-            <a href="mailto:exsample@gmail.com" target="_blank">Send a message</a>
+            <a href="mailto:ulfahnurfazri1416@gmail.com" target="_blank">Send a message</a>
           </article>
           <article className='contact__option'>
             <RiMessengerLine  className='contact__option-icon'/>
-            <h4>Messenger</h4>
+            <h4>Instagram</h4>
             <h5>facebook.com</h5>
             <a href="https://facebook.com" target="_blank">Send a message</a>
           </article>
           <article className='contact__option'>
             <BsWhatsapp  className='contact__option-icon'/>
-            <h4>WhatsApp</h4>
+            <h4>LinkedIn</h4>
             <h5>+123-456-7890</h5>
             <a href="https://www.whatsapp.com" target="_blank">Send a message</a>
           </article>
