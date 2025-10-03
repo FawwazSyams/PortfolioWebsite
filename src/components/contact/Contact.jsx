@@ -21,7 +21,7 @@ const Contact = () => {
             <RiInstagramLine  className='contact__option-icon'/>
             <h4>Instagram</h4>
             <h5>ulfahnur.f</h5>
-            <a href="https://facebook.com" target="_blank">Send a message</a>
+            <a href="https://instagram.com/ulfahnur.f" target="_blank">Send a message</a>
           </article>
           <article className='contact__option'>
             <RiLinkedinBoxLine  className='contact__option-icon'/>
