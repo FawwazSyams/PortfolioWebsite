@@ -1,8 +1,8 @@
 import React from 'react'
 import './contact.css'
 import {MdOutlineEmail} from 'react-icons/md'
-import {RiMessengerLine} from 'react-icons/ri'
-import {BsWhatsapp} from 'react-icons/bs'
+import {RiInstagramLine} from 'react-icons/ri'
+import {RiLinkedinBoxLine} from 'react-icons/ri'
 
 const Contact = () => {
   return (
@@ -14,19 +14,19 @@ const Contact = () => {
           <article className='contact__option'>
             <MdOutlineEmail className='contact__option-icon'/>
             <h4>Email</h4>
-            <h5>exsample@gmail.com</h5>
+            <h5>ulfahnurfazri1416@gmail.com</h5>
             <a href="mailto:ulfahnurfazri1416@gmail.com" target="_blank">Send a message</a>
           </article>
           <article className='contact__option'>
-            <RiMessengerLine  className='contact__option-icon'/>
+            <RiInstagramLine  className='contact__option-icon'/>
             <h4>Instagram</h4>
-            <h5>facebook.com</h5>
+            <h5>ulfahnur.f</h5>
             <a href="https://facebook.com" target="_blank">Send a message</a>
           </article>
           <article className='contact__option'>
-            <BsWhatsapp  className='contact__option-icon'/>
+            <RiLinkedinBoxLine  className='contact__option-icon'/>
             <h4>LinkedIn</h4>
-            <h5>+123-456-7890</h5>
+            <h5>Ulfah Nur Fazri</h5>
             <a href="https://www.whatsapp.com" target="_blank">Send a message</a>
           </article>
         </div>
